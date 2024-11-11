@@ -91,11 +91,9 @@ myplugin/
 │   │   │       ├── model/
 │   │   │       │   ├── CustomItem.java
 │   │   │       ├── repository/
-│   │   │       │   ├── ItemRepository.java
-│   │   │       │   └── MenuRepository.java
+│   │   │       │   ├── PlayerDataRepository.java
 │   │   │       └── service/
 │   │   │           ├── ItemService.java
-│   │   │           └── MenuService.java
 │   └── resources/
 │       └── plugin.yml                   // Plugin configuration file
 ```
