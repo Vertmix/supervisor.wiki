@@ -139,43 +139,6 @@ public class PlayerDataController {
 
 We recommend using [ACF (Aikar Command Framework)](https://github.com/aikar/commands) for your command framework. It simplifies command handling and provides a clean way to manage command arguments, permissions, and more.
 
-## Project Setup
-
-Here's an example of how to structure a Spigot plugin using the described MVC pattern.
-
-### Example Spigot Plugin Structure
-
-```
-myplugin/
-├── src/
-│   ├── main/
-│   │   ├── java/
-│   │   │   └── com/example/myplugin/
-│   │   │       ├── MyPlugin.java        // Main plugin class (entry point)
-│   │   │       ├── controller/
-│   │   │       │   ├── ItemController.java
-│   │   │       │   └── MenuController.java
-│   │   │       ├── model/
-│   │   │       │   ├── CustomItem.java
-│   │   │       │   └── Menu.java
-│   │   │       ├── repository/
-│   │   │       │   ├── ItemRepository.java
-│   │   │       │   └── MenuRepository.java
-│   │   │       └── service/
-│   │   │           ├── ItemService.java
-│   │   │           └── MenuService.java
-│   └── resources/
-│       └── plugin.yml                   // Plugin configuration file
-```
-
-- **MyPlugin.java**: Main entry point for the plugin. Initializes services and controllers.
-- **controller/**: Handles commands and menu interactions.
-- **model/**: Contains the data objects.
-- **repository/**: Stores the data and handles any data queries.
-- **service/**: Contains business logic, connecting the controller and repository layers.
-
-This structure maintains separation of concerns, allowing the plugin to be easily maintained and extended.
-
 ## Contributing
 
 If you're interested in contributing to the Supervisor project, feel free to submit pull requests or raise issues on GitHub. We welcome suggestions and improvements from the community.
